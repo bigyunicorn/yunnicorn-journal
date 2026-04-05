@@ -1,0 +1,17 @@
+# Credentials — NEVER commit these
+.env
+*.plist
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
